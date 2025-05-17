@@ -1,56 +1,56 @@
-#User Management
+# User Management
 
-Multiple user roles (admin, teacher/leader)
-Secure login and authentication
-User profile management
-Permission-based access controls
+- Multiple user roles (admin, teacher/leader)
+- Secure login and authentication
+- User profile management
+- Permission-based access controls
 
-#Member Management
+# Member Management
 
-Member registration and profiles
-Age/grade grouping
-Family relationships linking
-Social media contact information (mobile, WhatsApp, Snapchat, TikTok, Instagram)
-Special notes (special needs)
-Birthday tracking
+- Member registration and profiles
+- Age/grade grouping
+- Family relationships linking
+- Social media contact information (mobile, WhatsApp, Snapchat, TikTok, Instagram)
+- Special notes (special needs)
+- Birthday tracking
 
-#Attendance Tracking
+# Attendance Tracking
 
-Mark attendance with simple interface (present, absent, late)
-Timestamp attendance records
-Bulk attendance entry option
-Historical attendance records and reporting
-Attendance statistics and trends
-Class/group-specific attendance views
+- Mark attendance with simple interface (present, absent, late)
+- Timestamp attendance records
+- Bulk attendance entry option
+- Historical attendance records and reporting
+- Attendance statistics and trends
+- Class/group-specific attendance views
 
-#Absence Management
+# Absence Management
 
-Automated absence flagging
-Assign follow-up calls to leaders
-Track reasons for absence
-Pre-registered absence (vacations, etc.)
-Absence patterns detection
-Notification system for consecutive absences
+- Automated absence flagging
+- Assign follow-up calls to leaders
+- Track reasons for absence
+- Pre-registered absence (vacations, etc.)
+- Absence patterns detection
+- Notification system for consecutive absences
 
-Communication Features
+# Communication Features
 
-In-app messaging between leaders
-Automated notifications for leaders about absent members
-Bulk messaging to other leaders
-Call logging for follow-up calls
-Contact member through preferred platform (WhatsApp, mobile, social media)
+- In-app messaging between leaders
+- Automated notifications for leaders about absent members
+- Bulk messaging to other leaders
+- Call logging for follow-up calls
+- Contact member through preferred platform (WhatsApp, mobile, social media)
 
-Reporting & Analytics
+# Reporting & Analytics
 
-Attendance rate reports
-Member growth/decline reports
-Class size tracking
-Member participation metrics
-Export options (PDF, CSV)
-Dashboard with key metrics
+- Attendance rate reports
+- Member growth/decline reports
+- Class size tracking
+- Member participation metrics
+- Export options (PDF, CSV)
+- Dashboard with key metrics
 
-#Schedule Management
+# Schedule Management
 
-Class/event calendar
-Teacher/leader scheduling
-Special events management
+- Class/event calendar
+- Teacher/leader scheduling
+- Special events management
