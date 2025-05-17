@@ -1,11 +1,11 @@
-# User Management
+### User Management
 
 - Multiple user roles (admin, teacher/leader)
 - Secure login and authentication
 - User profile management
 - Permission-based access controls
 
-# Member Management
+### Member Management
 
 - Member registration and profiles
 - Age/grade grouping
@@ -14,7 +14,7 @@
 - Special notes (special needs)
 - Birthday tracking
 
-# Attendance Tracking
+### Attendance Tracking
 
 - Mark attendance with simple interface (present, absent, late)
 - Timestamp attendance records
@@ -23,7 +23,7 @@
 - Attendance statistics and trends
 - Class/group-specific attendance views
 
-# Absence Management
+### Absence Management
 
 - Automated absence flagging
 - Assign follow-up calls to leaders
@@ -32,7 +32,7 @@
 - Absence patterns detection
 - Notification system for consecutive absences
 
-# Communication Features
+### Communication Features
 
 - In-app messaging between leaders
 - Automated notifications for leaders about absent members
@@ -40,7 +40,7 @@
 - Call logging for follow-up calls
 - Contact member through preferred platform (WhatsApp, mobile, social media)
 
-# Reporting & Analytics
+### Reporting & Analytics
 
 - Attendance rate reports
 - Member growth/decline reports
@@ -49,7 +49,7 @@
 - Export options (PDF, CSV)
 - Dashboard with key metrics
 
-# Schedule Management
+### Schedule Management
 
 - Class/event calendar
 - Teacher/leader scheduling
