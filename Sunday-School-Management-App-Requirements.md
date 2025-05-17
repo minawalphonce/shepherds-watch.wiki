@@ -1,11 +1,11 @@
-User Management
+#User Management
 
 Multiple user roles (admin, teacher/leader)
 Secure login and authentication
 User profile management
 Permission-based access controls
 
-Member Management
+#Member Management
 
 Member registration and profiles
 Age/grade grouping
@@ -14,7 +14,7 @@ Social media contact information (mobile, WhatsApp, Snapchat, TikTok, Instagram)
 Special notes (special needs)
 Birthday tracking
 
-Attendance Tracking
+#Attendance Tracking
 
 Mark attendance with simple interface (present, absent, late)
 Timestamp attendance records
@@ -23,7 +23,7 @@ Historical attendance records and reporting
 Attendance statistics and trends
 Class/group-specific attendance views
 
-Absence Management
+#Absence Management
 
 Automated absence flagging
 Assign follow-up calls to leaders
@@ -49,7 +49,7 @@ Member participation metrics
 Export options (PDF, CSV)
 Dashboard with key metrics
 
-Schedule Management
+#Schedule Management
 
 Class/event calendar
 Teacher/leader scheduling
