@@ -7,10 +7,10 @@
 ## Main Flow:
 ### 1. Class Selection Screen
 
-> List of all available classes/groups
-Show class status: "Not taken today" / "Completed" / "In progress"
-Quick filters: Today's classes, My assigned classes, All classes
-Multiple selection option for leaders taking multiple classes
+List of all available classes/groups
+- Show class status: "Not taken today" / "Completed" / "In progress"
+- Quick filters: Today's classes, My assigned classes, All classes
+- Multiple selection option for leaders taking multiple classes
 
 ### 2. Attendance Entry Screen (for each selected class)
 
