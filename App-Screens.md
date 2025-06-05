@@ -1,8 +1,10 @@
-### Authentication & Setup
-
-1. Login Screen - Username/password login for leaders
-2. Password Reset Screen - For recovering access
-3. User Profile Screen - Edit personal information and preferences
+### App Launch & Onboarding
+1. Splash Screen
+2. Onboarding Slider (3-4 screens)
+3. Welcome/Login Screen
+4. Privacy & Permissions Screen
+5. Profile Setup (First-time users)
+6. User Profile Screen - Edit personal information and preferences
 
 ### Dashboard & Home
 
